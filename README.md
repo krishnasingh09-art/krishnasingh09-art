@@ -6,7 +6,6 @@
 - 1st-year B.Tech CSE student at **Walchand College of Engineering, Sangli**
 - Building practical prototypes using **Python, Streamlit, and AI tools**
 - Currently exploring open source and preparing for **GSoC**
-
 ## Featured Project
 - **[AML Network Analyzer](https://github.com/krishnasingh09-art/aml-network-analyzer-base)** — Anti-Money Laundering web dashboard built with Python & Streamlit featuring interactive transaction network graphs, Sankey diagrams, CSV bank statement uploads, and Light/Dark modes.
 ## GitHub Stats & Activity
