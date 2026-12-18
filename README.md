@@ -20,7 +20,6 @@ About Me:
     def __init__(self):
         self.name = "Krishna Singh"
         self.education = "B.Tech CSE | 1st Year"
-        self.college = "Walchand College of Engineering"
         self.location = "India"
         ]
 
